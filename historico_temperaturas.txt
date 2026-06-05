@@ -1,0 +1,13 @@
+05/06/2026 17:43:21 | 6.6°C | Temperatura OK
+05/06/2026 17:43:26 | 3.1°C | Temperatura OK
+05/06/2026 17:43:31 | 2.4°C | Temperatura OK
+05/06/2026 17:43:36 | 4.1°C | Temperatura OK
+05/06/2026 17:43:41 | 10.5°C | ALERTA! Temperatura fora do padrão
+05/06/2026 17:43:46 | 11.1°C | ALERTA! Temperatura fora do padrão
+05/06/2026 17:43:51 | 7.3°C | Temperatura OK
+05/06/2026 17:43:56 | 1.2°C | ALERTA! Temperatura fora do padrão
+05/06/2026 17:44:01 | 2.4°C | Temperatura OK
+05/06/2026 17:44:06 | 8.0°C | Temperatura OK
+05/06/2026 17:44:11 | 0.5°C | ALERTA! Temperatura fora do padrão
+05/06/2026 17:44:16 | 10.1°C | ALERTA! Temperatura fora do padrão
+05/06/2026 17:44:21 | 4.1°C | Temperatura OK
