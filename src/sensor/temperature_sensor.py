@@ -16,7 +16,7 @@ def verificar_status(temperatura):
         return "Temperatura OK"
     return "ALERTA! Temperatura fora do padrão"
 
-# Função para salvar os dados
+# Função para salvar os dados temporaria em um arquivo de texto
 def salvar_dados(temperatura, status):
     with open("historico_temperaturas.txt", "a") as arquivo:
         data_hora = datetime.now().strftime("%d/%m/%Y %H:%M:%S")

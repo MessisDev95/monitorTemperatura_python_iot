@@ -11,3 +11,104 @@
 05/06/2026 17:44:11 | 0.5°C | ALERTA! Temperatura fora do padrão
 05/06/2026 17:44:16 | 10.1°C | ALERTA! Temperatura fora do padrão
 05/06/2026 17:44:21 | 4.1°C | Temperatura OK
+07/06/2026 16:04:11 | 6.8°C | Temperatura OK
+07/06/2026 16:04:14 | 10.5°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:15 | 10.4°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:16 | 10.3°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:16 | 7.8°C | Temperatura OK
+07/06/2026 16:04:16 | 6.4°C | Temperatura OK
+07/06/2026 16:04:16 | 9.0°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:17 | 5.7°C | Temperatura OK
+07/06/2026 16:04:17 | 6.7°C | Temperatura OK
+07/06/2026 16:04:18 | 11.7°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:18 | 0.3°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:18 | 10.0°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:19 | 7.8°C | Temperatura OK
+07/06/2026 16:04:19 | 4.0°C | Temperatura OK
+07/06/2026 16:04:20 | 10.2°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:20 | 10.1°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:20 | 8.0°C | Temperatura OK
+07/06/2026 16:04:20 | 11.3°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:21 | 10.6°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:21 | 2.9°C | Temperatura OK
+07/06/2026 16:04:21 | 3.1°C | Temperatura OK
+07/06/2026 16:04:21 | 0.9°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:22 | 6.6°C | Temperatura OK
+07/06/2026 16:04:23 | 2.1°C | Temperatura OK
+07/06/2026 16:04:23 | 8.9°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:23 | 2.6°C | Temperatura OK
+07/06/2026 16:04:23 | 10.9°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:24 | 5.6°C | Temperatura OK
+07/06/2026 16:04:24 | 11.6°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:24 | 6.4°C | Temperatura OK
+07/06/2026 16:04:24 | 5.5°C | Temperatura OK
+07/06/2026 16:04:24 | 2.7°C | Temperatura OK
+07/06/2026 16:04:25 | 11.7°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:25 | 6.1°C | Temperatura OK
+07/06/2026 16:04:25 | 6.5°C | Temperatura OK
+07/06/2026 16:04:25 | 9.2°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:25 | 1.1°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:26 | 1.4°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:26 | 6.1°C | Temperatura OK
+07/06/2026 16:04:26 | 2.3°C | Temperatura OK
+07/06/2026 16:04:26 | 0.4°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:27 | 0.9°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:27 | 5.4°C | Temperatura OK
+07/06/2026 16:04:27 | 2.3°C | Temperatura OK
+07/06/2026 16:04:28 | 7.4°C | Temperatura OK
+07/06/2026 16:04:28 | 3.6°C | Temperatura OK
+07/06/2026 16:04:28 | 7.0°C | Temperatura OK
+07/06/2026 16:04:29 | 0.7°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:29 | 9.1°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:29 | 4.8°C | Temperatura OK
+07/06/2026 16:04:29 | 11.9°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:29 | 8.3°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:30 | 10.7°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:30 | 3.6°C | Temperatura OK
+07/06/2026 16:04:30 | 11.1°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:30 | 5.8°C | Temperatura OK
+07/06/2026 16:04:31 | 6.3°C | Temperatura OK
+07/06/2026 16:04:31 | 7.4°C | Temperatura OK
+07/06/2026 16:04:31 | 3.1°C | Temperatura OK
+07/06/2026 16:04:31 | 11.2°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:32 | 4.1°C | Temperatura OK
+07/06/2026 16:04:32 | 0.1°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:32 | 5.6°C | Temperatura OK
+07/06/2026 16:04:32 | 10.5°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:33 | 7.5°C | Temperatura OK
+07/06/2026 16:04:33 | 9.9°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:33 | 1.4°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:34 | 2.1°C | Temperatura OK
+07/06/2026 16:04:35 | 3.2°C | Temperatura OK
+07/06/2026 16:04:35 | 2.7°C | Temperatura OK
+07/06/2026 16:04:36 | 6.2°C | Temperatura OK
+07/06/2026 16:04:36 | 7.0°C | Temperatura OK
+07/06/2026 16:04:36 | 9.2°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:38 | 1.7°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:38 | 12.0°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:38 | 6.9°C | Temperatura OK
+07/06/2026 16:04:39 | 6.3°C | Temperatura OK
+07/06/2026 16:04:40 | 6.6°C | Temperatura OK
+07/06/2026 16:04:40 | 1.7°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:40 | 4.8°C | Temperatura OK
+07/06/2026 16:04:41 | 11.3°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:41 | 9.8°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:41 | 5.7°C | Temperatura OK
+07/06/2026 16:04:42 | 7.1°C | Temperatura OK
+07/06/2026 16:04:42 | 1.7°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:42 | 7.8°C | Temperatura OK
+07/06/2026 16:04:44 | 5.8°C | Temperatura OK
+07/06/2026 16:04:44 | 8.6°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:45 | 10.2°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:45 | 6.5°C | Temperatura OK
+07/06/2026 16:04:46 | 11.6°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:46 | 4.2°C | Temperatura OK
+07/06/2026 16:04:46 | 11.5°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:46 | 1.2°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:47 | 1.5°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:47 | 9.7°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:47 | 2.7°C | Temperatura OK
+07/06/2026 16:04:47 | 11.8°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:48 | 11.7°C | ALERTA! Temperatura fora do padrão
+07/06/2026 16:04:48 | 2.2°C | Temperatura OK
+07/06/2026 16:04:49 | 7.9°C | Temperatura OK
